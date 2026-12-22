@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="FluentValidation" />
+		<PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\SampleModularMonolitics.Shared.Domain\SampleModularMonolitics.Shared.Domain.csproj" />
+		<ProjectReference Include="..\SampleModularMonolitics.Shared.Contract\SampleModularMonolitics.Shared.Contract.csproj" />
+	</ItemGroup>
+
+</Project>

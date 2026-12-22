@@ -1,0 +1,24 @@
+# Build
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+TestResults/
+*.log
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+*.rsuser
+
+# NuGet
+*.nupkg
+packages/
+
+# اسرار و تنظیمات محلی: هرگز کامیت نشوند
+appsettings.*.local.json
+appsettings.Production.json
+secrets.json
+*.pfx
+.env

@@ -1,0 +1,22 @@
+<Project>
+
+  <!-- مدیریت مرکزی نسخه پکیج‌ها: نسخه فقط اینجا نوشته می‌شود، در csproj فقط نام پکیج. -->
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Shared.ApplicationServices (همان نسخه‌هایی که قبلاً در پروژه شما بود) -->
+    <PackageVersion Include="FluentValidation" Version="12.2.0" />
+    <PackageVersion Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.14" />
+    <!-- هم‌نسخه با Logging.Abstractions؛ اگر Restore خطا داد، نسخه را با آن یکی کنید -->
+    <PackageVersion Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.14" />
+
+    <!-- تست‌ها -->
+    <PackageVersion Include="coverlet.collector" Version="6.0.4" />
+    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageVersion Include="xunit" Version="2.9.3" />
+    <PackageVersion Include="xunit.runner.visualstudio" Version="3.1.4" />
+  </ItemGroup>
+
+</Project>

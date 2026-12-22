@@ -1,0 +1,23 @@
+<Solution>
+  <Folder Name="/Docs/" />
+  <Folder Name="/Docs/adr/" />
+  <Folder Name="/Docs/Deeployment/" />
+  <Folder Name="/Shared/">
+    <Project Path="Shared/SampleModularMonolitics.Shared.ApplicationServices/SampleModularMonolitics.Shared.ApplicationServices.csproj" />
+    <Project Path="Shared/SampleModularMonolitics.Shared.Contract/SampleModularMonolitics.Shared.Contract.csproj" />
+    <Project Path="Shared/SampleModularMonolitics.Shared.Domain/SampleModularMonolitics.Shared.Domain.csproj" />
+  </Folder>
+  <Folder Name="/Src/" />
+  <Folder Name="/Src/ModuleA/" />
+  <Folder Name="/Src/ModuleB/" />
+  <Folder Name="/Src/ModuleC/" />
+  <Folder Name="/Src/ModuleD/" />
+  <Folder Name="/Test/" />
+  <Folder Name="/Test/ModuleA/" />
+  <Folder Name="/Test/ModuleB/" />
+  <Folder Name="/Test/ModuleC/" />
+  <Folder Name="/Test/ModuleD/" />
+  <Folder Name="/Test/Shared/">
+    <Project Path="Test/Shared/SampleModularMonolitics.UnitTest/SampleModularMonolitics.UnitTest.csproj" Id="98721cad-eb30-4812-8a6c-00b7d75e9f02" />
+  </Folder>
+</Solution>
